@@ -35,10 +35,10 @@ interactive dashboard or AI-powered assistant?
  # PROJECT OBJECTIVE 
 Develop a professional, documented and validated consumer complaint intelligence solution that 
 enables stakeholders to: 
-• Monitor complaint volumes and trends. 
-• Identify frequently reported financial products and issues. 
-• Examine company response classifications. 
-• Analyse CFPB complaint-forwarding intervals. 
-• Investigate recorded response timeliness. 
-• Explore historical trends and future complaint-volume forecasting. 
-• Access validated complaint information through an AI-powered assistant.
+1. Monitor complaint volumes and trends.
+2. Identify frequently reported financial products and issues.
+3. Examine company response classifications.
+4.  Analyse CFPB complaint-forwarding intervals.
+5.  Investigate recorded response timeliness.
+6.  Explore historical trends and future complaint-volume forecasting.
+7.  Access validated complaint information through an AI-powered assistant.
